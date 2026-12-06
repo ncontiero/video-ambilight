@@ -2,7 +2,7 @@
   "name": "video-ambilight",
   "type": "module",
   "version": "1.0.0",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "description": "🌈 Ambilight Effect - React - Next.js (YouTube iframe, Video).",
   "author": "Nicolas Contiero <https://github.com/ncontiero>",
   "license": "MIT",
@@ -20,7 +20,7 @@
   "devDependencies": {
     "@ncontiero/eslint-config": "8.6.2",
     "@tailwindcss/cli": "4.3.5",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "tailwindcss": "4.3.5"
   }
 }
